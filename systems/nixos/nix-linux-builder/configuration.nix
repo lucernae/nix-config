@@ -1,4 +1,4 @@
-{ config, pkgs, ... }: {
+{ config, lib, pkgs, ... }: {
   imports = [
     ./hardware-configuration.nix
     ./networking.nix # generated at runtime by nixos-infect
@@ -8,6 +8,7 @@
   services.vscode-server.enable = true;
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nixpkgs.config.allowUnfreePredicate = pkg: lib.getName pkg == "claude-code";
 
   environment.systemPackages = with pkgs; [
     vim
@@ -43,6 +44,7 @@
   networking.hostName = "nix-linux-builder";
   networking.domain = "";
   services.openssh.enable = true;
+  services.qemuGuest.enable = true;
   services.fail2ban.enable = true;
   virtualisation.docker = {
     enable = true;
