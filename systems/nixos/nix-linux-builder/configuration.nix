@@ -2,7 +2,7 @@
   imports = [
     ./hardware-configuration.nix
     ./networking.nix # generated at runtime by nixos-infect
-    (fetchTarball "https://github.com/nix-community/nixos-vscode-server/tarball/master")
+    (fetchTarball { url = "https://github.com/nix-community/nixos-vscode-server/tarball/e8aac40ed8d76486859741b1608badeca3475943"; sha256 = "1z4ssjbv39pr28qzcy9k6j9ycvgxxzdvd7xvyvcsblz9hnws745w"; })
   ];
 
   services.vscode-server.enable = true;
