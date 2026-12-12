@@ -5,7 +5,7 @@
     # for nixpkgs
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-25.11";
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
-    nixpkgs-builder.url = "github:NixOS/nixpkgs/dd3cfcafd3168dacca0c76edcb40f60247041ade"; # NixOS 26.11
+    nixpkgs-builder.url = "github:NixOS/nixpkgs/b87562a3f61fbf8183b05d79be42f15d8df5308d"; # NixOS 26.11
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     # for mac setup using nix-darwin
     darwin.url = "github:lnl7/nix-darwin/nix-darwin-25.11";
